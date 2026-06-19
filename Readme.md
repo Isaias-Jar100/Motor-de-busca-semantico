@@ -56,15 +56,7 @@ Controla o fluxo da informação. Ele recebe a busca, pede os candidatos ao `Sem
 |**`sentence-transformers`**|Criação de Embeddings|Utiliza o modelo base `all-MiniLM-L6-v2`. Escolhido por ser extremamente leve (~80MB), rápido e não exigir GPU, alinhando-se perfeitamente com a proposta de rodar IA em ambientes restritos, mantendo alta precisão semântica.|
 |**`numpy`**|Computação Vetorial|Em vez de importar bancos de dados vetoriais pesados (como FAISS ou ChromaDB) para apenas 78 casos, o Numpy realiza o cálculo matemático do _score_ (produto interno) na memória com altíssima eficiência.|
 |**`spaCy` + `negspacy`**|NLP Simbólico e NegEx|O spaCy cria árvores de dependência sintática determinísticas. A extensão `negspacy` implementa o algoritmo NegEx (desenvolvido na Universidade de Pittsburgh), que é a forma mais leve e robusta de detectar negação clínica sem depender de LLMs generativas lentas e custosas.|
-
-## 🏆 Por que esta é uma excelente solução?
-
-1. **Abordagem de Engenharia de Software Robusta:** O código é fortemente tipado (`typing`), utiliza tratamento de exceções adequado e isola as responsabilidades em classes bem definidas (Solid/Orientação a Objetos).
-    
-2. **Desenvolvimento Guiado por Especificação (SDD):** O código fonte não foi gerado de forma aleatória por tentativa e erro em uma interface de chat. Ele foi construído definindo-se primeiramente um contrato rigoroso (arquitetura, entradas e saídas), resultando em um código muito mais limpo e previsível.
-    
-3. **Eficiência e Autonomia:** Ao resolver o problema da semântica com _Embeddings_ e da negação com _Symbolic NLP_, a solução atinge o estado da arte para busca clínica operando 100% offline, sem _delay_ de rede e sem custos de API externa.
-    
+  
 
 ## 🚀 Como Executar o Projeto
 
